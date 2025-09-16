@@ -1,19 +1,16 @@
-const num1 = document.getElementById('num1');
-const num2 = document.getElementById('num2');
-const addBtn = document.getElementById('btn');
-
-addBtn.addEventListener('click', () => {
-    const n1 = parseFloat(num1.value);
-    const n2 = parseFloat(num2.value);
-    alert(n1 + n2);
-    console.log(n1 + n2);
-})
-addBtn();
-
-
-
-
-function sayHello(){
-    console.log("Hello");
-}
-sayHello();
+// if else statements
+  const grade =window.prompt("enter the grade  ")
+  const age = window.prompt("enter the current age the person")
+  const healthStatus =true;
+  function DrivingLicense(){
+       if(input>=10 && healthStatus ===true){
+            alert("you can start the driving License")
+       }
+       else if(input>=10 && age>=18){
+        window.alert("you can start driving license")
+       }
+       else{
+        alert("you can not start driving License ")
+       }
+  }
+DrivingLicense()
