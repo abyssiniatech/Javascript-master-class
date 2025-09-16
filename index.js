@@ -1,17 +1,31 @@
-// objects in javascript
-const person ={
-    name: "surafel",
-    age:23,
-    isHappy:true,
-    info:function(){
-        console.log(`${this.name} ${this.age}`)
-    }
+// increment project
+
+const results=document.getElementById("results")
+const dec=document.getElementById("dec")
+const res=document.getElementById("res")
+const inc=document.getElementById("inc")
+console.log('====================================');
+console.log(results);
+console.log('====================================');
+let count=0;
+function handleIncrement(){
+    dec.addEventListener("click",function(){
+       
+        // decrement logic in javascript
+        count--
+        results.textContent=count
+        
+
+    
+        
+    })
+    res.addEventListener("click",function(){
+        count=0;
+        results.textContent=count 
+    })
+    inc.addEventListener("click",function(){
+        count++;
+        results.textContent=count
+    })
 }
-
-console.log(person)
-
-
-
-// rest operator in js
-let number= [1,2,3]
-console.log([ ...Rest])
+handleIncrement()
