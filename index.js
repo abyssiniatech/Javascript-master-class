@@ -17,3 +17,36 @@ const filterInfo =information.filter(function(item){
       return item.age>=40
 })
 console.log(filterInfo)
+
+
+// map methods in js
+
+const newName=information.map(list=>{
+    return list.name
+})
+console.log(newName)
+
+
+// find method in js
+const findmethod=information.find((item)=>{
+    return item.name="surafel"
+})
+console.log(findmethod)
+
+
+
+
+// foreach method in js
+console.log(`hello these is the best programming langudge`)
+const foreachmethod=information.forEach(items=>{
+    console.log(items.age);
+})
+console.log(foreachmethod)
+
+
+
+
+// include method in array 
+let num1=[1,2,3,4,5,6]
+const includeMethod=num1.includes(2)
+console.log(includeMethod)
