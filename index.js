@@ -1,16 +1,25 @@
-const promise = new Promise((resolve,reject) =>{
-      let  val=true;
-          if(val){
-            resolve("congratulation this is the best")
-          }
-          else{
-            reject("error happend")
-          }
-})
-promise.then(val =>{
-      console.log("success",val)
-})
-promise.catch(err => {
-      console.log(`the error has happend `,err)
-})
-promise.finally( ()=>console.log("🌟🌟🌟🌟🌟🌞"))
+
+const ul1 = document.getElementById("ul1");
+const data = 'https://jsonplaceholder.typicode.com/posts';
+
+async function test() {
+  try {
+    const res = await fetch(data);
+    const datas = await res.json();
+
+    // Clear old content
+    ul1.innerHTML = "";
+
+    // Loop through data
+    datas.map((da) => {
+      const li = document.createElement("li"); // create new li
+      li.textContent =da.userId             // set text
+      li.textContent = da.title; 
+      ul1.appendChild(li);                    // add to ul
+    });
+  } catch (e) {
+    console.error("Error:", e);
+  }
+}
+
+test();
