@@ -1,17 +1,16 @@
-// promis in js
-function Promises(){
-      const val=false;
-    return new Promise((resolve,reject)=>{
+const promise = new Promise((resolve,reject) =>{
+      let  val=true;
           if(val){
-            resolve("Success")
+            resolve("congratulation this is the best")
           }
           else{
-            reject("error")
+            reject("error happend")
           }
-    })
-}
-Promises()
-
-.then(info=>console.log(info))
-
-.catch(err=>console.log(`404 | the error has happend ${err}`))
+})
+promise.then(val =>{
+      console.log("success",val)
+})
+promise.catch(err => {
+      console.log(`the error has happend `,err)
+})
+promise.finally( ()=>console.log("🌟🌟🌟🌟🌟🌞"))
