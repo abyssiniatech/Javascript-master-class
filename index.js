@@ -1,12 +1,17 @@
-//settimeout function in js
-setTimeout(() =>{
-      console.log("hello these is the best")
-},3000) 
+// promis in js
+function Promises(){
+      const val=false;
+    return new Promise((resolve,reject)=>{
+          if(val){
+            resolve("Success")
+          }
+          else{
+            reject("error")
+          }
+    })
+}
+Promises()
 
+.then(info=>console.log(info))
 
-
-
-// settime interval
-setInterval(() =>{
-      console.log("run after one second")
-},1000)
+.catch(err=>console.log(`404 | the error has happend ${err}`))
