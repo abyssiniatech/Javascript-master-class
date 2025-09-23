@@ -1,16 +1,12 @@
-const val=false;
-function pro(){
-  return new Promise((resolve, reject)=>{
-      if(val ===true){
-            resolve("excute the code")
-      }
-      else{
-            reject("error")
-      }
-  })
-}
-pro()
+//settimeout function in js
+setTimeout(() =>{
+      console.log("hello these is the best")
+},3000) 
 
-.then(resolve =>console.log("hello these is the best"))
 
-.catch(error =>console.log(error))
+
+
+// settime interval
+setInterval(() =>{
+      console.log("run after one second")
+},1000)
