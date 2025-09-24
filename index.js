@@ -1,21 +1,37 @@
-const Info = ()=>{
-  console.log("run after 3 seconds")
+// lexical scope
+
+function sayhello(){
+     var num1=12;
+         function internal(){
+          console.log(num1)
+         }
+         internal()
+}
+sayhello();
+
+
+
+
+
+
+
+(function(){
+  console.log("hello world")
+})
+()
+
+
+
+
+
+// callback function
+function a(callback){
+  console.log("A")
 }
 
-
-
-setTimeout(()=>{
-   Info()
-},3000)
-
-
-
-function SayHello(){
-  console.log("Run after 2 seconds")
+function b(){
+  console.log("B")
+  
 }
 
-
-
-setTimeout(()=>{
-       SayHello()
-},2000)
+b(a())
